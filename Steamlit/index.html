@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIGGLEBOT &amp; CO. — Funny Kids AI &amp; Magic Backpack</title>
+  <meta name="description" content="Playful 3D paper-printed kids AI chatbot powered by Groq Qwen 3.8 27B with an optional Magic Backpack for homework documents and cited clues.">
+  <meta name="theme-color" content="#F8F2DF">
+  <link rel="canonical" href="/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E3402D' stroke='%231E1A17' stroke-width='4'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='26' fill='%23F8F2DF'%3EGB%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:title" content="GIGGLEBOT &amp; CO. — Funny Kids AI &amp; Magic Backpack">
+  <meta property="og:description" content="Playful 3D paper-printed kids AI chatbot powered by Groq with a Magic Backpack for documents and clues.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/sun.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GIGGLEBOT &amp; CO. — Funny Kids AI &amp; Magic Backpack">
+  <meta name="twitter:description" content="Playful 3D paper-printed kids AI chatbot powered by Groq with a Magic Backpack for documents and clues.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gaegu:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="header-info-strip">
+    <div class="container header-info-strip__inner">
+      <span>Powered by Groq · Qwen 3.8 27B Brain</span>
+      <span>Always awake 24/7 · Hybrid BM25 + MiniLM Clue Search</span>
+      <span>Wholesome and kid-safe. Zero emojis, ever.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="brand-mark" href="#top">
+        <span class="brand-mark__badge" aria-hidden="true">GB</span>
+        <span>GIGGLEBOT &amp; CO.</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation" data-nav-menu>
+        <a href="#how-it-works">How it works</a>
+        <a href="#buddies">Buddies</a>
+        <a href="#features">Features</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#studio" class="btn btn--primary">Silly Chat</a>
+        <a href="/trial.html" class="btn btn--sun">Book Trial Pass</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <div class="hero__meta-line">Silly chat · Magic Backpack · Hybrid clues</div>
+            <h1 class="hero__title">
+              <span class="hero__title-line">A CURIOUS KID</span>
+              <span class="hero__title-line">NEEDS A</span>
+              <span class="hero__title-line"><span class="hand-accent">funny</span></span>
+              <span class="hero__title-line">BOT!</span>
+            </h1>
+            <p class="hero__lead">
+              Friendly AI chat, goofy jokes and a Magic Backpack for homework, stories and weird questions. Come for a quick chat, go home with a very tired, very smug brain.
+            </p>
+            <div class="hero__actions">
+              <a href="#studio" class="btn btn--primary">Open Silly Chat</a>
+              <a href="#features" class="btn">See features</a>
+              <a href="/trial.html" class="btn btn--sky">Customize Trial Pass</a>
+              <div class="stamp-badge" aria-label="Fast brain 0.3 seconds">
+                <span>First chat</span>
+                <strong>FREE</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 3D WebGL Mascot Stage -->
+          <div class="stage-3d">
+            <div class="stage-3d__canvas" id="hero-3d-canvas" role="img" aria-label="Interactive 3D character mascot. Drag to spin."></div>
+            <div class="stage-3d__hud">
+              <span>Drag the 3D buddy to spin</span>
+              <div class="stage-3d__buddy-pills" role="group" aria-label="Switch 3D buddy">
+                <button type="button" class="pill-btn is-active" data-hero-buddy="Beep-Boop Bob" aria-pressed="true">Bob</button>
+                <button type="button" class="pill-btn" data-hero-buddy="Professor Dino" aria-pressed="false">Dino</button>
+                <button type="button" class="pill-btn" data-hero-buddy="Captain Sparkle" aria-pressed="false">Sparkle</button>
+                <button type="button" class="pill-btn" data-hero-buddy="Sir Ribbit" aria-pressed="false">Ribbit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Draggable Hosted Paper Stickers -->
+        <div class="sticker-tray" aria-label="Interactive sticker board">
+          <span class="sticker-tray__label">psst, drag the stickers (or nudge with arrow keys)</span>
+          <div class="sticker-tray__items">
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable sun sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/sun.webp" alt="" width="56" height="56">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable heart sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/heart.webp" alt="" width="56" height="56">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable bouncy ball sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/ball.webp" alt="" width="56" height="56">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable paw doodle sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/paw.webp" alt="" width="56" height="56" loading="lazy">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable bone doodle sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/bone.webp" alt="" width="56" height="56" loading="lazy">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable bowl sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/bowl1.webp" alt="" width="56" height="56" loading="lazy">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable snack sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/sausage.webp" alt="" width="56" height="56" loading="lazy">
+            </div>
+            <div class="sticker" tabindex="0" role="button" aria-label="Draggable hydrant sticker" data-sticker>
+              <img src="https://www.draftly.space/preset-sites/scruff-and-co/media/stickers/hydrant.webp" alt="" width="56" height="56" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats Strip -->
+        <div class="stats-strip" data-reveal>
+          <div class="stat-card card-3d">
+            <strong>131K</strong>
+            <span>context memory tokens on Qwen 3.8</span>
+          </div>
+          <div class="stat-card card-3d">
+            <strong>4</strong>
+            <span>silly AI buddies ready to chat</span>
+          </div>
+          <div class="stat-card card-3d">
+            <strong>5</strong>
+            <span>backpack file types (PDF, DOCX, TXT, MD, CSV)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillar-bar" aria-label="Core capabilities">
+        <div class="container pillar-bar__list">
+          <div class="pillar-bar__item">SILLY CHAT</div>
+          <div class="pillar-bar__item">MAGIC BACKPACK</div>
+          <div class="pillar-bar__item">HYBRID CLUES</div>
+          <div class="pillar-bar__item">FOLLOW-UP FIX</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How a Chat Adventure Works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">One smart loop</span>
+        <h2 class="section-title">
+          What your buddy does while <span class="hand-accent hand-accent--sky">you</span> ask
+        </h2>
+
+        <div class="steps-grid">
+          <article class="step-card card-3d" data-reveal>
+            <span class="step-card__num">01</span>
+            <h3>Question Check</h3>
+            <p>Reads your follow-up and remembers the chat. We figure out what "the second one" meant before searching.</p>
+          </article>
+
+          <article class="step-card card-3d" data-reveal>
+            <span class="step-card__num">02</span>
+            <h3>Backpack Hunt</h3>
+            <p>Runs Hybrid search across your PDFs, Word docs and notes: BM25 word-hunting plus MiniLM brain vectors.</p>
+          </article>
+
+          <article class="step-card card-3d" data-reveal>
+            <span class="step-card__num">03</span>
+            <h3>Silly Brain Boost</h3>
+            <p>Wakes up Bob, Dino, Sparkle or Sir Ribbit at your chosen Silliness Meter for clear, wholesome laughs.</p>
+          </article>
+
+          <article class="step-card card-3d" data-reveal>
+            <span class="step-card__num">04</span>
+            <h3>Cited Answer</h3>
+            <p>Streams a clean, emoji-free reply with numbered Secret Clue cards you can open and check anytime.</p>
+          </article>
+        </div>
+
+        <div class="quote-banner" data-reveal>
+          <blockquote>
+            "Homework used to take an hour of sighing: now he asks Professor Dino for three clues and laughs through the whole chapter."
+          </blockquote>
+          <cite>Maya, parent of Leo (age 9)</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Buddies -->
+    <section class="section pack-section" id="buddies">
+      <div class="container">
+        <span class="eyebrow">Meet the buddies</span>
+        <h2 class="section-title">
+          Characters who <span class="hand-accent">really</span> explain
+        </h2>
+        <p class="pack-intro">
+          Our four AI personalities run on Groq Qwen 3.8 27B, tuned for elementary-safe humour and clear teaching, and bribed mostly with weird questions. Pick one below to swap the 3D hero and jump straight into chat.
+        </p>
+
+        <div class="buddies-grid">
+          <article class="buddy-tile card-3d" data-reveal>
+            <div>
+              <span class="buddy-tile__code">BOT</span>
+              <h3>Beep-Boop Bob</h3>
+              <p class="buddy-tile__role">Goofy robot</p>
+              <p>Runs on peanut butter and giggles. Explains tricky science using BEEP-BOOP sound effects.</p>
+            </div>
+            <button type="button" class="btn btn--primary" data-pick-buddy="Beep-Boop Bob">Pick Bob</button>
+          </article>
+
+          <article class="buddy-tile card-3d" data-reveal>
+            <div>
+              <span class="buddy-tile__code">DINO</span>
+              <h3>Professor Dino</h3>
+              <p class="buddy-tile__role">Clumsy T-Rex</p>
+              <p>Types with tiny arms. Drops playful ROAR moments and prehistoric jokes into every lesson.</p>
+            </div>
+            <button type="button" class="btn btn--primary" data-pick-buddy="Professor Dino">Pick Dino</button>
+          </article>
+
+          <article class="buddy-tile card-3d" data-reveal>
+            <div>
+              <span class="buddy-tile__code">HERO</span>
+              <h3>Captain Sparkle</h3>
+              <p class="buddy-tile__role">Unicorn superhero</p>
+              <p>Brings WHOOSH energy and cheers curious kids on like a Saturday morning cartoon coach.</p>
+            </div>
+            <button type="button" class="btn btn--primary" data-pick-buddy="Captain Sparkle">Pick Sparkle</button>
+          </article>
+
+          <article class="buddy-tile card-3d" data-reveal>
+            <div>
+              <span class="buddy-tile__code">FROG</span>
+              <h3>Sir Ribbit</h3>
+              <p class="buddy-tile__role">Pond wizard</p>
+              <p>Goes RIBBIT when excited and turns confusing homework pages into silly pond stories.</p>
+            </div>
+            <button type="button" class="btn btn--primary" data-pick-buddy="Sir Ribbit">Pick Ribbit</button>
+          </article>
+        </div>
+
+        <div class="trust-row" data-reveal>
+          <div class="trust-pill">Wholesome kid-safe filter</div>
+          <div class="trust-pill">Zero emojis, ever</div>
+          <div class="trust-pill">Live Groq streaming</div>
+          <div class="trust-pill">Inspectable clue citations</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features & Modes (with 3D CSS Cube Artifacts) -->
+    <section class="section" id="features">
+      <div class="container">
+        <span class="eyebrow">Features and modes</span>
+        <h2 class="section-title">
+          Built for <span class="hand-accent hand-accent--tomato">giggles</span> and real answers
+        </h2>
+
+        <div class="features-grid">
+          <article class="feature-card card-3d" data-reveal>
+            <div class="feature-card__3d-stage" aria-hidden="true">
+              <div class="artifact-3d">
+                <div class="artifact-3d__face artifact-3d__face--front">CHAT</div>
+                <div class="artifact-3d__face artifact-3d__face--back">FUN</div>
+                <div class="artifact-3d__face artifact-3d__face--right">JOKE</div>
+                <div class="artifact-3d__face artifact-3d__face--left">ASK</div>
+                <div class="artifact-3d__face artifact-3d__face--top">BOT</div>
+                <div class="artifact-3d__face artifact-3d__face--bottom">AI</div>
+              </div>
+            </div>
+            <div class="feature-card__head">
+              <h3>Silly Chat Mode</h3>
+              <span class="feature-card__tag">Zero setup needed</span>
+            </div>
+            <p>Chat freely with any of the four buddies, dial the Silliness Meter, or hit Surprise Me for a random weird prompt.</p>
+            <ul class="spec-list">
+              <li><div><strong>Tiny Giggle</strong><small>Clear answer with one gentle pun</small></div><span class="spec-badge">Calm</span></li>
+              <li><div><strong>Super Goofy</strong><small>Sound effects and funny comparisons</small></div><span class="spec-badge">Default</span></li>
+              <li><div><strong>MAXIMUM BANANAS</strong><small>Full cartoon absurdity, still factual</small></div><span class="spec-badge">Wild</span></li>
+            </ul>
+          </article>
+
+          <article class="feature-card card-3d" data-reveal>
+            <div class="feature-card__3d-stage feature-card__3d-stage--sun" aria-hidden="true">
+              <div class="artifact-3d">
+                <div class="artifact-3d__face artifact-3d__face--front">PDF</div>
+                <div class="artifact-3d__face artifact-3d__face--back">DOCX</div>
+                <div class="artifact-3d__face artifact-3d__face--right">CSV</div>
+                <div class="artifact-3d__face artifact-3d__face--left">TXT</div>
+                <div class="artifact-3d__face artifact-3d__face--top">RAG</div>
+                <div class="artifact-3d__face artifact-3d__face--bottom">RRF</div>
+              </div>
+            </div>
+            <div class="feature-card__head">
+              <h3>Magic Backpack (RAG)</h3>
+              <span class="feature-card__tag">5 file formats</span>
+            </div>
+            <p>Upload school notes, stories or handouts. Files split into overlapping puzzle pieces and build a searchable index.</p>
+            <ul class="spec-list">
+              <li><div><strong>Hybrid Search</strong><small>MiniLM embeddings plus BM25 merged with RRF</small></div><span class="spec-badge">Hybrid</span></li>
+              <li><div><strong>Semantic Search</strong><small>Matches meaning even with different words</small></div><span class="spec-badge">Vectors</span></li>
+              <li><div><strong>Keyword Search</strong><small>Fast exact Okapi BM25 word matching</small></div><span class="spec-badge">BM25</span></li>
+            </ul>
+          </article>
+
+          <article class="feature-card card-3d" data-reveal>
+            <div class="feature-card__3d-stage feature-card__3d-stage--tomato" aria-hidden="true">
+              <div class="artifact-3d">
+                <div class="artifact-3d__face artifact-3d__face--front">CLUE</div>
+                <div class="artifact-3d__face artifact-3d__face--back">#1</div>
+                <div class="artifact-3d__face artifact-3d__face--right">PAGE</div>
+                <div class="artifact-3d__face artifact-3d__face--left">FIND</div>
+                <div class="artifact-3d__face artifact-3d__face--top">FACT</div>
+                <div class="artifact-3d__face artifact-3d__face--bottom">TEST</div>
+              </div>
+            </div>
+            <div class="feature-card__head">
+              <h3>Clue Detective &amp; Explorer</h3>
+              <span class="feature-card__tag">Verify every fact</span>
+            </div>
+            <p>Inspect every passage your buddy used, run dry-run retrieval checks without calling the LLM, and browse pages.</p>
+            <ul class="spec-list">
+              <li><div><strong>Secret Clues</strong><small>Numbered [1][2] cards with match scores</small></div><span class="spec-badge">Inline</span></li>
+              <li><div><strong>Clue Detective</strong><small>Preview matching passages before chatting</small></div><span class="spec-badge">0 tokens</span></li>
+              <li><div><strong>Puzzle Pieces</strong><small>Check chunked text and page labels</small></div><span class="spec-badge">Clean</span></li>
+            </ul>
+          </article>
+
+          <article class="feature-card card-3d" data-reveal>
+            <div class="feature-card__3d-stage" aria-hidden="true">
+              <div class="artifact-3d">
+                <div class="artifact-3d__face artifact-3d__face--front">GROQ</div>
+                <div class="artifact-3d__face artifact-3d__face--back">QWEN</div>
+                <div class="artifact-3d__face artifact-3d__face--right">131K</div>
+                <div class="artifact-3d__face artifact-3d__face--left">FAST</div>
+                <div class="artifact-3d__face artifact-3d__face--top">LOG</div>
+                <div class="artifact-3d__face artifact-3d__face--bottom">.MD</div>
+              </div>
+            </div>
+            <div class="feature-card__head">
+              <h3>Brain &amp; Safety Controls</h3>
+              <span class="feature-card__tag">Live Groq API</span>
+            </div>
+            <p>Automatic model discovery selects Qwen 3.8 27B first, rewrites vague follow-ups, and exports Markdown adventure logs.</p>
+            <ul class="spec-list">
+              <li><div><strong>Qwen 3.8 27B</strong><small>Snappy direct chat, 131K context window</small></div><span class="spec-badge">Primary</span></li>
+              <li><div><strong>GPT-OSS 120B / 20B</strong><small>Optional deep reasoning models in list</small></div><span class="spec-badge">Ready</span></li>
+              <li><div><strong>Adventure Log</strong><small>Save conversation and clues as Markdown</small></div><span class="spec-badge">.md</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <span class="eyebrow">Real reactions</span>
+        <h2 class="section-title">
+          Giggle <span class="hand-accent">tested</span>
+        </h2>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card card-3d" data-reveal>
+            <p>"We tried plain search sites. This is the one where she drops her science PDF in the Magic Backpack and asks Sir Ribbit to turn it into a frog story."</p>
+            <footer>Priya + Mia (age 8)</footer>
+          </blockquote>
+
+          <blockquote class="review-card card-3d" data-reveal>
+            <p>"Asked Beep-Boop Bob why penguins' feet do not freeze and got a two-paragraph answer plus three clues from our nature guide."</p>
+            <footer>Tom + Noah (age 10)</footer>
+          </blockquote>
+
+          <blockquote class="review-card card-3d" data-reveal>
+            <p>"No emojis, zero clutter, and the Clue Detective tab shows me the exact page every homework answer came from."</p>
+            <footer>Aisha + Zain (age 9)</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive 3D Chat & Magic Backpack Studio -->
+    <section class="section studio-section" id="studio">
+      <div class="container">
+        <span class="eyebrow">Live Groq Workspace</span>
+        <h2 class="section-title">
+          Chat with <span class="hand-accent hand-accent--sky">your</span> buddy now
+        </h2>
+
+        <div class="studio-shell">
+          <!-- Left Control Deck -->
+          <aside class="studio-panel" aria-label="Chatbot and backpack controls">
+            <h3 class="studio-panel__title">Buddy Controls</h3>
+
+            <div class="control-group">
+              <label for="studio-buddy">Pick your silly buddy</label>
+              <select class="field-select" id="studio-buddy">
+                <option value="Beep-Boop Bob">Beep-Boop Bob</option>
+                <option value="Professor Dino">Professor Dino</option>
+                <option value="Captain Sparkle">Captain Sparkle</option>
+                <option value="Sir Ribbit">Sir Ribbit</option>
+              </select>
+              <p id="studio-buddy-blurb" style="font-size:0.84rem;margin:0.45rem 0 0;color:var(--ink-soft);"></p>
+            </div>
+
+            <fieldset class="control-group" style="border:0;padding:0;margin:0 0 var(--space-4);">
+              <legend>Silliness meter</legend>
+              <div class="radio-pills">
+                <input type="radio" id="silly-tiny" name="silliness" value="Tiny Giggle">
+                <label for="silly-tiny">Tiny Giggle</label>
+
+                <input type="radio" id="silly-goofy" name="silliness" value="Super Goofy" checked>
+                <label for="silly-goofy">Super Goofy</label>
+
+                <input type="radio" id="silly-max" name="silliness" value="MAXIMUM BANANAS">
+                <label for="silly-max">MAXIMUM BANANAS</label>
+              </div>
+            </fieldset>
+
+            <div class="control-group">
+              <label for="studio-model">Robot brain (Groq model)</label>
+              <select class="field-select" id="studio-model">
+                <option value="qwen/qwen3.8-27b">Qwen 3.8 27B — Speedy Giggle Brain (Best)</option>
+              </select>
+            </div>
+
+            <div class="control-group" style="display:grid;gap:0.55rem;">
+              <button type="button" class="btn btn--sun" id="btn-boop">Boop Connection Test</button>
+              <div id="boop-status" aria-live="polite" style="font-size:0.82rem;font-weight:600;color:var(--ink-soft);"></div>
+              <button type="button" class="btn" data-open-knobs>Grown-Up / Nerd Knobs</button>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.55rem;">
+              <button type="button" class="btn" id="btn-clear-chat" disabled>Fresh Start</button>
+              <button type="button" class="btn" id="btn-export-chat" disabled>Save Log</button>
+            </div>
+          </aside>
+
+          <!-- Right Workspace: Chat + Magic Backpack -->
+          <div>
+            <div class="studio-tabs" role="tablist" aria-label="Workspace mode">
+              <button type="button" role="tab" id="tab-chat" class="btn btn--primary" aria-selected="true" aria-controls="panel-chat">Silly Chat</button>
+              <button type="button" role="tab" id="tab-backpack" class="btn" aria-selected="false" aria-controls="panel-backpack">Magic Backpack</button>
+            </div>
+
+            <!-- Chat Panel -->
+            <div id="panel-chat" role="tabpanel" aria-labelledby="tab-chat" class="chat-box">
+              <div class="chat-box__head">
+                <span class="chat-status-pill" id="studio-key-badge">Connecting...</span>
+                <span class="chat-status-pill" id="studio-backpack-badge">Backpack: Empty</span>
+                <button type="button" class="btn btn--sun" id="btn-surprise">Surprise Me!</button>
+              </div>
+
+              <div class="chat-log" id="chat-log" aria-live="polite">
+                <div class="chat-empty" id="chat-empty">
+                  <strong>Heya, Human! Ready for giggles and brainwaves?</strong>
+                  <p style="margin:0.35rem 0 0;color:var(--ink-soft);">
+                    Ask anything right here, switch to the Magic Backpack tab to upload study files, or tap a starter below:
+                  </p>
+                  <div class="chat-starters" id="chat-starters"></div>
+                </div>
+              </div>
+
+              <form class="chat-compose" id="chat-form">
+                <label class="sr-only" for="chat-input">Type a question for your buddy</label>
+                <input class="field-input" id="chat-input" type="text" placeholder="Ask something weird, funny, or curious..." autocomplete="off">
+                <button type="submit" class="btn btn--primary" id="btn-send">Send</button>
+              </form>
+            </div>
+
+            <!-- Magic Backpack Panel -->
+            <div id="panel-backpack" role="tabpanel" aria-labelledby="tab-backpack" class="backpack-panel" hidden>
+              <div>
+                <h3 class="studio-panel__title">Pack Your Magic Backpack</h3>
+                <p style="margin:0 0 0.75rem;color:var(--ink-soft);">
+                  Upload PDF, Word (DOCX), TXT, MD or CSV files so your buddy can answer using numbered Secret Clues.
+                </p>
+                <form id="upload-form" style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+                  <label class="sr-only" for="upload-files">Choose documents to upload</label>
+                  <input class="field-input" id="upload-files" type="file" accept=".pdf,.docx,.txt,.md,.csv" multiple style="flex:1;min-width:220px;">
+                  <button type="submit" class="btn btn--primary">Stuff Into Backpack</button>
+                </form>
+                <div id="upload-status" aria-live="polite" style="margin-top:0.55rem;font-size:0.86rem;font-weight:600;"></div>
+              </div>
+
+              <div>
+                <h4 style="font-family:var(--font-display);margin:0 0 0.5rem;">Inside Your Backpack</h4>
+                <div id="docs-list" style="display:grid;gap:0.5rem;"></div>
+              </div>
+
+              <div>
+                <h4 style="font-family:var(--font-display);margin:0 0 0.35rem;">Clue Detective Test</h4>
+                <p style="margin:0 0 0.5rem;font-size:0.86rem;color:var(--ink-soft);">
+                  Test which backpack clues light up for a question without spending AI tokens.
+                </p>
+                <form id="detective-form" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <label class="sr-only" for="detective-query">Clue test question</label>
+                  <input class="field-input" id="detective-query" type="text" placeholder="For example: What are the key facts?" style="flex:1;min-width:200px;">
+                  <button type="submit" class="btn btn--sky">Find Clues</button>
+                </form>
+                <div id="detective-results" style="margin-top:0.65rem;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-band__card" data-reveal>
+          <h2 class="section-title">
+            Ready for a <span class="hand-accent">curious</span> kid tonight?
+          </h2>
+          <p>First chat is instant. Pick a silly buddy, customize a Trial Pass, or drop a homework page in the Magic Backpack.</p>
+          <p style="font-size:var(--text-sm);font-weight:700;">Takes about 30 seconds. Powered locally by your Groq backend.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;">
+            <a href="/trial.html" class="btn btn--primary">Book a Trial Chat Pass</a>
+            <a href="#studio" class="btn">Jump to Silly Chat</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <strong style="font-family:var(--font-display);">GIGGLEBOT &amp; CO.</strong>
+        <p style="margin:0.3rem 0 0;opacity:0.85;">
+          Kids AI chat and Magic Backpack on Groq. Every question is a good question, some just need a funnier explanation.
+        </p>
+      </div>
+      <div style="font-family:var(--font-hand);font-size:1.3rem;">
+        Drawn and printed on paper, run on biscuits and Python.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Nerd Knobs Modal Dialog -->
+  <div class="dialog-backdrop" data-knobs-dialog hidden>
+    <div class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="knobs-title">
+      <div class="dialog-card__head">
+        <h3 id="knobs-title" style="font-family:var(--font-display);margin:0;">Grown-Up / Nerd Knobs</h3>
+        <button type="button" class="btn" data-close-knobs>Close</button>
+      </div>
+
+      <div class="control-group">
+        <label for="knob-key">Optional Groq API Key override (kept in browser memory)</label>
+        <input class="field-input" id="knob-key" type="password" placeholder="Uses .streamlit/secrets.toml by default">
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+        <div class="control-group">
+          <label for="knob-temp">Wildness (temperature)</label>
+          <input class="field-input" id="knob-temp" type="number" min="0" max="1" step="0.05" value="0.7">
+        </div>
+        <div class="control-group">
+          <label for="knob-tokens">Max tokens</label>
+          <input class="field-input" id="knob-tokens" type="number" min="128" max="4096" step="128" value="1024">
+        </div>
+        <div class="control-group">
+          <label for="knob-context-window">Context window (tokens)</label>
+          <input class="field-input" id="knob-context-window" type="number" min="4096" max="32768" step="1024" value="8192">
+        </div>
+        <div class="control-group">
+          <label for="knob-turns">Memory turns</label>
+          <input class="field-input" id="knob-turns" type="number" min="0" max="10" step="1" value="6">
+        </div>
+        <div class="control-group">
+          <label for="knob-mode">Search trick</label>
+          <select class="field-select" id="knob-mode">
+            <option value="Hybrid">Hybrid (Vectors + BM25)</option>
+            <option value="Semantic">Semantic (Vectors)</option>
+            <option value="Keyword">Keyword (BM25)</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="knob-topk">Clues per answer</label>
+          <input class="field-input" id="knob-topk" type="number" min="1" max="10" value="4">
+        </div>
+        <div class="control-group">
+          <label for="knob-minsim">Minimum similarity</label>
+          <input class="field-input" id="knob-minsim" type="number" min="0" max="0.8" step="0.05" value="0.25">
+        </div>
+      </div>
+
+      <div class="control-group" style="display:grid;gap:0.45rem;">
+        <label><input type="checkbox" id="knob-rewrite" checked> Fix follow-up questions automatically</label>
+        <label><input type="checkbox" id="knob-strict"> Backpack-only mode (answer strictly from uploaded files)</label>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:0.6rem;align-items:end;">
+        <div>
+          <label for="knob-chunk" style="font-size:0.82rem;font-weight:700;">Piece size</label>
+          <input class="field-input" id="knob-chunk" type="number" min="300" max="2000" step="50" value="900">
+        </div>
+        <div>
+          <label for="knob-overlap" style="font-size:0.82rem;font-weight:700;">Overlap</label>
+          <input class="field-input" id="knob-overlap" type="number" min="0" max="400" step="10" value="150">
+        </div>
+        <button type="button" class="btn btn--sky" id="btn-apply-chunk">Re-cut</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/scripts/main.js"></script>
+</body>
+</html>

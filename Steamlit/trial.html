@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Trial Chat Pass — GIGGLEBOT &amp; CO.</title>
+  <meta name="description" content="Customize a friendly GiggleBot &amp; Co. trial chat pass with your favourite buddy, silliness level, and topic.">
+  <meta name="theme-color" content="#F8F2DF">
+  <link rel="canonical" href="/trial.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E3402D' stroke='%231E1A17' stroke-width='4'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='26' fill='%23F8F2DF'%3EGB%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gaegu:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="brand-mark" href="/index.html">
+        <span class="brand-mark__badge" aria-hidden="true">GB</span>
+        <span>GIGGLEBOT &amp; CO.</span>
+      </a>
+      <nav class="site-nav" aria-label="Secondary navigation" style="display:flex;position:static;background:transparent;border:0;box-shadow:none;padding:0;flex-direction:row;flex-wrap:wrap;">
+        <a href="/index.html">Back to Home</a>
+        <a href="/index.html#studio" class="btn btn--primary">Open Silly Chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <div style="text-align:center;max-width:62ch;margin-inline:auto;margin-bottom:var(--space-6);">
+        <span class="eyebrow">A trial chat pass</span>
+        <h1 class="section-title">
+          Customize your <span class="hand-accent">buddy</span> pass
+        </h1>
+        <p class="hero__lead" style="margin-inline:auto;">
+          First chat is free. Pick a silly buddy, choose a topic, and launch right into the 3D chat studio. Takes about 30 seconds. No payment needed.
+        </p>
+      </div>
+
+      <div id="trial-live" class="sr-only" aria-live="polite"></div>
+
+      <form class="trial-form" id="trial-form" novalidate>
+        <div>
+          <label for="kid_name" style="display:block;font-weight:700;margin-bottom:0.35rem;">Kid nickname</label>
+          <input class="field-input" id="kid_name" name="kid_name" type="text" placeholder="For example: Captain Leo" required>
+          <div class="field-error" id="err-kid_name"></div>
+        </div>
+
+        <div>
+          <label for="buddy" style="display:block;font-weight:700;margin-bottom:0.35rem;">Choose your buddy</label>
+          <select class="field-select" id="buddy" name="buddy" required>
+            <option value="">-- Select a buddy --</option>
+            <option value="Beep-Boop Bob">Beep-Boop Bob (Goofy robot)</option>
+            <option value="Professor Dino">Professor Dino (Clumsy T-Rex)</option>
+            <option value="Captain Sparkle">Captain Sparkle (Unicorn superhero)</option>
+            <option value="Sir Ribbit">Sir Ribbit (Pond wizard)</option>
+          </select>
+          <div class="field-error" id="err-buddy"></div>
+        </div>
+
+        <fieldset style="border:0;padding:0;margin:0;">
+          <legend style="font-weight:700;margin-bottom:0.4rem;">Silliness meter</legend>
+          <div class="radio-pills">
+            <input type="radio" id="t-tiny" name="silliness" value="Tiny Giggle">
+            <label for="t-tiny">Tiny Giggle</label>
+
+            <input type="radio" id="t-goofy" name="silliness" value="Super Goofy" checked>
+            <label for="t-goofy">Super Goofy</label>
+
+            <input type="radio" id="t-max" name="silliness" value="MAXIMUM BANANAS">
+            <label for="t-max">MAXIMUM BANANAS</label>
+          </div>
+        </fieldset>
+
+        <div>
+          <label for="topic" style="display:block;font-weight:700;margin-bottom:0.35rem;">First question or homework topic</label>
+          <input class="field-input" id="topic" name="topic" type="text" placeholder="For example: Why do volcanoes sneeze lava?" required>
+          <div class="field-error" id="err-topic"></div>
+        </div>
+
+        <div>
+          <label style="display:flex;gap:0.6rem;align-items:flex-start;font-weight:600;cursor:pointer;">
+            <input id="parent_ok" name="parent_ok" type="checkbox" style="width:20px;height:20px;margin-top:2px;">
+            <span>Grown-up check: ready for wholesome, emoji-free AI chat.</span>
+          </label>
+          <div class="field-error" id="err-parent_ok"></div>
+        </div>
+
+        <button type="submit" class="btn btn--primary">Create Buddy Pass</button>
+      </form>
+
+      <div class="trial-form" id="trial-success" hidden style="text-align:center;background:var(--sky-soft);">
+        <span class="eyebrow">Pass printed and ready</span>
+        <h2 class="section-title" style="margin-bottom:var(--space-2);">You are all set!</h2>
+        <p id="trial-pass-details" style="font-weight:700;"></p>
+        <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;">
+          <a id="trial-launch" href="/index.html#studio" class="btn btn--primary">Launch Buddy in Chat Studio</a>
+          <a href="/trial.html" class="btn">Make Another Pass</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <strong style="font-family:var(--font-display);">GIGGLEBOT &amp; CO.</strong>
+      <span>Drawn and printed on paper, run on biscuits and Python.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/scripts/trial.js"></script>
+</body>
+</html>
